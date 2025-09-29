@@ -1,0 +1,120 @@
+body{
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: black;
+}
+    
+.contenedor{
+     perspective: 250px;
+    width: 300px;
+    height: 150px;
+    position: relative;
+}
+    
+.tarjeta{
+    width: 50px;
+    height: 100px;
+    background-color: red;
+    font-size: 40px;
+    position: absolute;
+    top: 35px;
+    left: 125px;
+    border-radius: 8px;
+    text-align: center;
+    cursor: pointer;
+    animation: Carrusel 8s linear infinite;
+}
+    
+@keyframes Carrusel{
+    from {
+        transform: rotateY(360deg)
+        translateZ(100px);
+        z-index: 10;
+        opacity: 0.9;
+    }
+    50%{
+        z-index: -10;
+     }
+     to{
+         transform: rotateX(0deg)
+         translateZ(100px);
+    }
+ }
+    
+
+    
+#chetos{
+    background-image:
+    url(img/efe34538-40c9-478e-991c-92e826de1f7f.jpg);
+    background-size: cover;
+    background-position:center;
+    animation-delay: -1s;
+}
+
+#papas{
+    background-image:
+    url(img/olawe.jpg);
+    background-size: cover;
+    background-position:center;
+    animation-delay: -2s;
+}
+
+#drpepper{
+    background-image:
+    url(img/I\ Can\'t\ Sleep\ By\ GerarWayFan2013.jpg);
+    background-size: cover;
+    background-position:center;
+    animation-delay: -3s;
+}
+
+#pizza{
+    background-image:
+    url(img/Donnie\ Darko.jpg);
+    background-size: cover;
+    background-position:center;
+    animation-delay: -4s;
+}
+
+#pepsi{
+    background-image:
+    url(img/Mom\ please\ let\ me\ have\ some\ Dew.jpg);
+    background-size: cover;
+    background-position:center;
+    animation-delay: -5s;
+}
+
+#meowl{
+    background-image:
+    url(img/meowl3.jpg);
+    background-size: cover;
+    background-position:center;
+    animation-delay: -6s;
+}
+
+#ohno{
+    background-image:
+    url(img/125bd627-bd07-4f06-8a03-718727ba16d3.jpg);
+    background-size: cover;
+    background-position:center;
+    animation-delay: -7s;
+}
+
+#ou{
+    background-image:
+    url(img/Abandoned\ core.jpg);
+    background-size: cover;
+    background-position:center;
+    animation-delay: -8s;
+}
+     
+.tarjeta h3{
+    color: white;
+    font-size: 5px;
+    font-family: 'Franklin Gothic Medium',
+    'Arial Narrow', Arial, sans-serif;
+    margin-top: 70px;
+    background-color: black;
+}
+
